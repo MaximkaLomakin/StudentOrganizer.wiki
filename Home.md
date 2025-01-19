@@ -1,1 +1,1 @@
-Welcome to the StudentOrganizer wiki!
+Welcome to the StudentOrganizer wiki! 
